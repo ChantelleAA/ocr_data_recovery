@@ -1,0 +1,406 @@
+2026-05-15 12:05:24,194  INFO     === Ghana climate records scraper ===
+2026-05-15 12:05:24,194  INFO     Output: /home/chantelle/Desktop/ocr_data_recovery/ghana_images
+2026-05-15 12:05:24,194  INFO     [root] https://digital.nmla.metoffice.gov.uk/index.php?name=SO_95955feb-edca-4224-b8a4-fcb81a7c73bf
+2026-05-15 12:05:27,040  INFO     [root] https://metoffice.access.preservica.com/?pg=3&name=SO_95955feb-edca-4224-b8a4-fcb81a7c73bf
+2026-05-15 12:05:31,082  INFO     Found 25 station collections
+2026-05-15 12:05:31,082  INFO     [station] Abomposu
+2026-05-15 12:05:31,082  INFO       [station] https://metoffice.access.preservica.com/SO_92bc0850-bd28-4ea6-9a19-156b1a64acdd/
+2026-05-15 12:05:34,515  INFO       5 records
+2026-05-15 12:05:35,490  INFO         saved: ABOMPOSU_1932.pdf  (311 KB)
+2026-05-15 12:05:37,652  INFO         saved: ABOMPOSU_1933.pdf  (1265 KB)
+2026-05-15 12:05:39,958  INFO         saved: ABOMPOSU_1934.pdf  (1302 KB)
+2026-05-15 12:05:42,691  INFO         saved: ABOMPOSU_1935.pdf  (1319 KB)
+2026-05-15 12:05:45,142  INFO         saved: ABOMPOSU_1936.pdf  (1414 KB)
+2026-05-15 12:05:46,642  INFO     [station] Abosso
+2026-05-15 12:05:46,642  INFO       [station] https://metoffice.access.preservica.com/SO_9cf57594-52da-40ee-a100-428e3dead179/
+2026-05-15 12:05:49,872  INFO       2 records
+2026-05-15 12:05:50,564  INFO         saved: ABOSSO_1937.pdf  (1235 KB)
+2026-05-15 12:05:53,275  INFO         saved: ABOSSO_1938.pdf  (210 KB)
+2026-05-15 12:05:54,776  INFO     [station] Aburi
+2026-05-15 12:05:54,776  INFO       [station] https://metoffice.access.preservica.com/SO_a2c4f5ed-69ec-4439-b6db-369c83a5c1c1/
+2026-05-15 12:05:57,554  INFO       [station] https://metoffice.access.preservica.com/SO_a2c4f5ed-69ec-4439-b6db-369c83a5c1c1/?pg=3
+2026-05-15 12:06:00,245  INFO       21 records
+2026-05-15 12:06:00,869  INFO         saved: ABURI_1893.pdf  (630 KB)
+2026-05-15 12:06:03,180  INFO         saved: ABURI_1894.pdf  (2203 KB)
+2026-05-15 12:06:05,695  INFO         saved: ABURI_1895.pdf  (2091 KB)
+2026-05-15 12:06:08,109  INFO         saved: ABURI_1896.pdf  (2253 KB)
+2026-05-15 12:06:10,263  INFO         saved: ABURI_1897.pdf  (2141 KB)
+2026-05-15 12:06:12,849  INFO         saved: ABURI_1898.pdf  (2374 KB)
+2026-05-15 12:06:15,193  INFO         saved: ABURI_1899.pdf  (2274 KB)
+2026-05-15 12:06:17,631  INFO         saved: ABURI_1900.pdf  (1986 KB)
+2026-05-15 12:06:19,789  INFO         saved: ABURI_1901.pdf  (1988 KB)
+2026-05-15 12:06:22,029  INFO         saved: ABURI_1902.pdf  (2720 KB)
+2026-05-15 12:06:24,346  INFO         saved: ABURI_1903.pdf  (2305 KB)
+2026-05-15 12:06:26,743  INFO         saved: ABURI_1904.pdf  (2177 KB)
+2026-05-15 12:06:28,887  INFO         saved: ABURI_1905.pdf  (2018 KB)
+2026-05-15 12:06:31,124  INFO         saved: ABURI_1906.pdf  (2013 KB)
+2026-05-15 12:06:33,365  INFO         saved: ABURI_1907.pdf  (1966 KB)
+2026-05-15 12:06:35,455  INFO         saved: ABURI_1908.pdf  (2009 KB)
+2026-05-15 12:06:37,953  INFO         saved: ABURI_1909.pdf  (1909 KB)
+2026-05-15 12:06:40,179  INFO         saved: ABURI_1910.pdf  (2079 KB)
+2026-05-15 12:06:42,506  INFO         saved: ABURI_1911.pdf  (1934 KB)
+2026-05-15 12:06:44,517  INFO         saved: ABURI_1912_01-1912_06.pdf  (1045 KB)
+2026-05-15 12:06:46,728  INFO         saved: ABURI_1938.pdf  (288 KB)
+2026-05-15 12:06:48,229  INFO     [station] Accra
+2026-05-15 12:06:48,229  INFO       [station] https://metoffice.access.preservica.com/SO_745423fa-1b98-4702-977c-bed7bbc5a44a/
+2026-05-15 12:06:51,209  INFO       [station] https://metoffice.access.preservica.com/SO_745423fa-1b98-4702-977c-bed7bbc5a44a/?pg=4
+2026-05-15 12:06:53,562  INFO       22 records
+2026-05-15 12:06:54,063  INFO         saved: ACCRA_1893.pdf  (551 KB)
+2026-05-15 12:06:56,773  INFO         saved: ACCRA_1894.pdf  (2241 KB)
+2026-05-15 12:06:58,792  INFO         saved: ACCRA_1895.pdf  (2143 KB)
+2026-05-15 12:07:00,971  INFO         saved: ACCRA_1896.pdf  (2326 KB)
+2026-05-15 12:07:03,396  INFO         saved: ACCRA_1897.pdf  (1935 KB)
+2026-05-15 12:07:05,857  INFO         saved: ACCRA_1898.pdf  (2084 KB)
+2026-05-15 12:07:08,679  INFO         saved: ACCRA_1899.pdf  (2126 KB)
+2026-05-15 12:07:11,073  INFO         saved: ACCRA_1900.pdf  (1983 KB)
+2026-05-15 12:07:13,632  INFO         saved: ACCRA_1901.pdf  (1996 KB)
+2026-05-15 12:07:15,909  INFO         saved: ACCRA_1902.pdf  (2508 KB)
+2026-05-15 12:07:18,352  INFO         saved: ACCRA_1903.pdf  (2038 KB)
+2026-05-15 12:07:20,485  INFO         saved: ACCRA_1904.pdf  (2024 KB)
+2026-05-15 12:07:22,634  INFO         saved: ACCRA_1905.pdf  (2072 KB)
+2026-05-15 12:07:24,590  INFO         saved: ACCRA_1906.pdf  (2010 KB)
+2026-05-15 12:07:26,968  INFO         saved: ACCRA_1907.pdf  (1953 KB)
+2026-05-15 12:07:29,183  INFO         saved: ACCRA_1908.pdf  (1909 KB)
+2026-05-15 12:07:31,436  INFO         saved: ACCRA_1909.pdf  (1965 KB)
+2026-05-15 12:07:33,623  INFO         saved: ACCRA_1910.pdf  (2035 KB)
+2026-05-15 12:07:35,844  INFO         saved: ACCRA_1911.pdf  (2009 KB)
+2026-05-15 12:07:38,182  INFO         saved: ACCRA_1912_01-1912_06.pdf  (996 KB)
+2026-05-15 12:07:42,353  INFO         saved: ACCRA_1957.pdf  (36915 KB)
+2026-05-15 12:07:46,063  INFO         saved: ACCRA_1958.pdf  (35280 KB)
+2026-05-15 12:07:47,568  INFO     [station] Achimota
+2026-05-15 12:07:47,568  INFO       [station] https://metoffice.access.preservica.com/SO_b47f93c0-c413-40d2-9e67-c50e770ddf97/
+2026-05-15 12:07:50,080  INFO       12 records
+2026-05-15 12:07:50,865  INFO         saved: ACHIMOTA_1927.pdf  (1247 KB)
+2026-05-15 12:07:53,425  INFO         saved: ACHIMOTA_1928.pdf  (1471 KB)
+2026-05-15 12:07:55,641  INFO         saved: ACHIMOTA_1929.pdf  (1423 KB)
+2026-05-15 12:07:57,839  INFO         saved: ACHIMOTA_1930.pdf  (1397 KB)
+2026-05-15 12:07:59,807  INFO         saved: ACHIMOTA_1931.pdf  (1426 KB)
+2026-05-15 12:08:01,810  INFO         saved: ACHIMOTA_1932.pdf  (1609 KB)
+2026-05-15 12:08:04,621  INFO         saved: ACHIMOTA_1933.pdf  (1050 KB)
+2026-05-15 12:08:06,614  INFO         saved: ACHIMOTA_1934.pdf  (1143 KB)
+2026-05-15 12:08:08,809  INFO         saved: ACHIMOTA_1935.pdf  (1221 KB)
+2026-05-15 12:08:11,130  INFO         saved: ACHIMOTA_1936.pdf  (1295 KB)
+2026-05-15 12:08:13,191  INFO         saved: ACHIMOTA_1937.pdf  (1320 KB)
+2026-05-15 12:08:15,655  INFO         saved: ACHIMOTA_1938.pdf  (237 KB)
+2026-05-15 12:08:17,155  INFO     [station] Addah
+2026-05-15 12:08:17,155  INFO       [station] https://metoffice.access.preservica.com/SO_f0a7b769-152f-447b-8ffb-9252b375977d/
+2026-05-15 12:08:20,195  INFO       16 records
+2026-05-15 12:08:21,155  INFO         saved: ADDAH_1895.pdf  (503 KB)
+2026-05-15 12:08:23,568  INFO         saved: ADDAH_1896.pdf  (2147 KB)
+2026-05-15 12:08:25,887  INFO         saved: ADDAH_1897.pdf  (1882 KB)
+2026-05-15 12:08:28,083  INFO         saved: ADDAH_1898.pdf  (1970 KB)
+2026-05-15 12:08:30,646  INFO         saved: ADDAH_1899.pdf  (2176 KB)
+2026-05-15 12:08:32,732  INFO         saved: ADDAH_1900.pdf  (1918 KB)
+2026-05-15 12:08:34,832  INFO         saved: ADDAH_1901.pdf  (2021 KB)
+2026-05-15 12:08:37,012  INFO         saved: ADDAH_1902-01.pdf  (190 KB)
+2026-05-15 12:08:39,196  INFO         saved: ADDAH_1909.pdf  (1168 KB)
+2026-05-15 12:08:41,380  INFO         saved: ADDAH_1910.pdf  (1977 KB)
+2026-05-15 12:08:43,734  INFO         saved: ADDAH_1911.pdf  (1901 KB)
+2026-05-15 12:08:45,727  INFO         saved: ADDAH_1912_01-1912_06.pdf  (973 KB)
+2026-05-15 12:08:47,772  INFO         saved: ADDAH_1917.pdf  (392 KB)
+2026-05-15 12:08:50,009  INFO         saved: ADDAH_1918.pdf  (601 KB)
+2026-05-15 12:08:52,174  INFO         saved: ADDAH_1919.pdf  (480 KB)
+2026-05-15 12:08:54,204  INFO         saved: ADDAH_1920.pdf  (474 KB)
+2026-05-15 12:08:55,705  INFO     [station] Akokoaso
+2026-05-15 12:08:55,705  INFO       [station] https://metoffice.access.preservica.com/SO_fb046d73-4876-4921-b5e6-0cf9001b103c/
+2026-05-15 12:08:58,174  INFO       4 records
+2026-05-15 12:08:58,800  INFO         saved: AKOKOASO_1932.pdf  (685 KB)
+2026-05-15 12:09:01,000  INFO         saved: AKOKOASO_1933.pdf  (1219 KB)
+2026-05-15 12:09:03,134  INFO         saved: AKOKOASO_1934.pdf  (1161 KB)
+2026-05-15 12:09:05,208  INFO         saved: AKOKOASO_1935.pdf  (1268 KB)
+2026-05-15 12:09:06,708  INFO     [station] Akuse
+2026-05-15 12:09:06,708  INFO       [station] https://metoffice.access.preservica.com/SO_48370598-9b86-4ed5-9741-53fdef8b74d2/
+2026-05-15 12:09:09,248  INFO       18 records
+2026-05-15 12:09:09,819  INFO         saved: AKUSE_1921.pdf  (1306 KB)
+2026-05-15 12:09:12,351  INFO         saved: AKUSE_1922.pdf  (1423 KB)
+2026-05-15 12:09:14,387  INFO         saved: AKUSE_1923.pdf  (1324 KB)
+2026-05-15 12:09:16,528  INFO         saved: AKUSE_1924.pdf  (1723 KB)
+2026-05-15 12:09:18,662  INFO         saved: AKUSE_1925.pdf  (1816 KB)
+2026-05-15 12:09:20,719  INFO         saved: AKUSE_1926.pdf  (1457 KB)
+2026-05-15 12:09:22,697  INFO         saved: AKUSE_1927.pdf  (1327 KB)
+2026-05-15 12:09:25,492  INFO         saved: AKUSE_1928.pdf  (1453 KB)
+2026-05-15 12:09:27,839  INFO         saved: AKUSE_1929.pdf  (1515 KB)
+2026-05-15 12:09:30,117  INFO         saved: AKUSE_1930.pdf  (1583 KB)
+2026-05-15 12:09:32,180  INFO         saved: AKUSE_1931.pdf  (1713 KB)
+2026-05-15 12:09:34,197  INFO         saved: AKUSE_1932.pdf  (1380 KB)
+2026-05-15 12:09:36,245  INFO         saved: AKUSE_1933.pdf  (1152 KB)
+2026-05-15 12:09:39,182  INFO         saved: AKUSE_1934.pdf  (1344 KB)
+2026-05-15 12:09:41,215  INFO         saved: AKUSE_1935.pdf  (1282 KB)
+2026-05-15 12:09:43,219  INFO         saved: AKUSE_1936.pdf  (1395 KB)
+2026-05-15 12:09:45,236  INFO         saved: AKUSE_1937.pdf  (1574 KB)
+2026-05-15 12:09:47,301  INFO         saved: AKUSE_1938.pdf  (254 KB)
+2026-05-15 12:09:48,801  INFO     [station] Assuantsi (Asuansi)
+2026-05-15 12:09:48,802  INFO       [station] https://metoffice.access.preservica.com/SO_13ff1e14-043f-4499-8b84-edb27ade648b/
+2026-05-15 12:09:51,117  INFO       18 records
+2026-05-15 12:09:52,074  INFO         saved: ASSUANTSI_1921.pdf  (1452 KB)
+2026-05-15 12:09:54,179  INFO         saved: ASSUANTSI_1922.pdf  (1656 KB)
+2026-05-15 12:09:56,203  INFO         saved: ASSUANTSI_1923.pdf  (1436 KB)
+2026-05-15 12:09:58,268  INFO         saved: ASSUANTSI_1924.pdf  (1515 KB)
+2026-05-15 12:10:00,987  INFO         saved: ASSUANTSI_1925.pdf  (1596 KB)
+2026-05-15 12:10:03,169  INFO         saved: ASSUANTSI_1926.pdf  (1494 KB)
+2026-05-15 12:10:05,201  INFO         saved: ASSUANTSI_1927.pdf  (1307 KB)
+2026-05-15 12:10:07,182  INFO         saved: ASSUANTSI_1928.pdf  (1429 KB)
+2026-05-15 12:10:09,661  INFO         saved: ASSUANTSI_1929.pdf  (1703 KB)
+2026-05-15 12:10:12,624  INFO         saved: ASSUANTSI_1930.pdf  (1719 KB)
+2026-05-15 12:10:15,303  INFO         saved: ASSUANTSI_1931.pdf  (1864 KB)
+2026-05-15 12:10:17,447  INFO         saved: ASSUANTSI_1932.pdf  (3166 KB)
+2026-05-15 12:10:19,902  INFO         saved: ASSUANTSI_1933.pdf  (1259 KB)
+2026-05-15 12:10:21,934  INFO         saved: ASSUANTSI_1934.pdf  (1417 KB)
+2026-05-15 12:10:24,201  INFO         saved: ASSUANTSI_1935.pdf  (1580 KB)
+2026-05-15 12:10:26,360  INFO         saved: ASSUANTSI_1936.pdf  (1512 KB)
+2026-05-15 12:10:28,374  INFO         saved: ASSUANTSI_1937.pdf  (1405 KB)
+2026-05-15 12:10:30,606  INFO         saved: ASSUANTSI_1938.pdf  (261 KB)
+2026-05-15 12:10:32,107  INFO     [station] Atwabo
+2026-05-15 12:10:32,112  INFO       [station] https://metoffice.access.preservica.com/SO_b724b2cd-5f00-4b35-a5bb-874241ee4c3b/
+2026-05-15 12:10:34,540  INFO       4 records
+2026-05-15 12:10:35,292  INFO         saved: ATWABO_1928.pdf  (274 KB)
+2026-05-15 12:10:37,703  INFO         saved: ATWABO_1929.pdf  (1539 KB)
+2026-05-15 12:10:39,775  INFO         saved: ATWABO_1930.pdf  (1518 KB)
+2026-05-15 12:10:42,039  INFO         saved: ATWABO_1931.pdf  (1645 KB)
+2026-05-15 12:10:43,540  INFO     [station] Axim
+2026-05-15 12:10:43,540  INFO       [station] https://metoffice.access.preservica.com/SO_9626530c-d3fb-4e43-88eb-06e7db2f842f/
+2026-05-15 12:10:45,808  INFO       [station] https://metoffice.access.preservica.com/SO_9626530c-d3fb-4e43-88eb-06e7db2f842f/?pg=2
+2026-05-15 12:10:48,062  INFO       40 records
+2026-05-15 12:10:48,710  INFO         saved: AXIM_1895.pdf  (570 KB)
+2026-05-15 12:10:50,850  INFO         saved: AXIM_1896.pdf  (2338 KB)
+2026-05-15 12:10:53,049  INFO         saved: AXIM_1897.pdf  (2443 KB)
+2026-05-15 12:10:55,320  INFO         saved: AXIM_1898.pdf  (2032 KB)
+2026-05-15 12:10:57,322  INFO         saved: AXIM_1899.pdf  (2089 KB)
+2026-05-15 12:10:59,319  INFO         saved: AXIM_1900.pdf  (1946 KB)
+2026-05-15 12:11:01,500  INFO         saved: AXIM_1901.pdf  (1985 KB)
+2026-05-15 12:11:03,773  INFO         saved: AXIM_1902.pdf  (2238 KB)
+2026-05-15 12:11:05,954  INFO         saved: AXIM_1903.pdf  (2257 KB)
+2026-05-15 12:11:08,144  INFO         saved: AXIM_1904.pdf  (1952 KB)
+2026-05-15 12:11:10,303  INFO         saved: AXIM_1905.pdf  (2109 KB)
+2026-05-15 12:11:12,693  INFO         saved: AXIM_1906.pdf  (1971 KB)
+2026-05-15 12:11:14,752  INFO         saved: AXIM_1907.pdf  (1978 KB)
+2026-05-15 12:11:16,760  INFO         saved: AXIM_1908.pdf  (1933 KB)
+2026-05-15 12:11:18,900  INFO         saved: AXIM_1909.pdf  (1962 KB)
+2026-05-15 12:11:21,001  INFO         saved: AXIM_1910.pdf  (1997 KB)
+2026-05-15 12:11:23,185  INFO         saved: AXIM_1911.pdf  (1923 KB)
+2026-05-15 12:11:25,243  INFO         saved: AXIM_1912_01-1912_06.pdf  (977 KB)
+2026-05-15 12:11:27,333  INFO         saved: AXIM_1917.pdf  (768 KB)
+2026-05-15 12:11:29,557  INFO         saved: AXIM_1918.pdf  (594 KB)
+2026-05-15 12:11:31,781  INFO         saved: AXIM_1919.pdf  (459 KB)
+2026-05-15 12:11:33,785  INFO         saved: AXIM_1920.pdf  (492 KB)
+2026-05-15 12:11:35,867  INFO         saved: AXIM_1921.pdf  (1201 KB)
+2026-05-15 12:11:38,087  INFO         saved: AXIM_1922.pdf  (1664 KB)
+2026-05-15 12:11:40,453  INFO         saved: AXIM_1923.pdf  (1383 KB)
+2026-05-15 12:11:42,436  INFO         saved: AXIM_1924.pdf  (1779 KB)
+2026-05-15 12:11:44,692  INFO         saved: AXIM_1925.pdf  (1576 KB)
+2026-05-15 12:11:46,802  INFO         saved: AXIM_1926.pdf  (1379 KB)
+2026-05-15 12:11:48,848  INFO         saved: AXIM_1927.pdf  (1396 KB)
+2026-05-15 12:11:50,941  INFO         saved: AXIM_1928.pdf  (1306 KB)
+2026-05-15 12:11:52,954  INFO         saved: AXIM_1929.pdf  (1472 KB)
+2026-05-15 12:11:55,022  INFO         saved: AXIM_1930.pdf  (1466 KB)
+2026-05-15 12:11:57,210  INFO         saved: AXIM_1931.pdf  (1769 KB)
+2026-05-15 12:11:59,639  INFO         saved: AXIM_1932.pdf  (1848 KB)
+2026-05-15 12:12:01,772  INFO         saved: AXIM_1933.pdf  (1345 KB)
+2026-05-15 12:12:03,878  INFO         saved: AXIM_1934.pdf  (1143 KB)
+2026-05-15 12:12:05,828  INFO         saved: AXIM_1935.pdf  (1285 KB)
+2026-05-15 12:12:08,119  INFO         saved: AXIM_1936.pdf  (1444 KB)
+2026-05-15 12:12:10,339  INFO         saved: AXIM_1937.pdf  (1506 KB)
+2026-05-15 12:12:12,265  INFO         saved: AXIM_1938.pdf  (253 KB)
+2026-05-15 12:12:13,765  INFO     [station] Begoro
+2026-05-15 12:12:13,765  INFO       [station] https://metoffice.access.preservica.com/SO_2615a793-9f8d-47f0-970b-2351f39a4b2a/
+2026-05-15 12:12:16,178  INFO       15 records
+2026-05-15 12:12:16,781  INFO         saved: BEGORO_1922.pdf  (1585 KB)
+2026-05-15 12:12:19,415  INFO         saved: BEGORO_1923.pdf  (1552 KB)
+2026-05-15 12:12:21,637  INFO         saved: BEGORO_1924.pdf  (1775 KB)
+2026-05-15 12:12:23,966  INFO         saved: BEGORO_1925.pdf  (1694 KB)
+2026-05-15 12:12:25,906  INFO         saved: BEGORO_1926.pdf  (1214 KB)
+2026-05-15 12:12:27,881  INFO         saved: BEGORO_1927.pdf  (1277 KB)
+2026-05-15 12:12:30,044  INFO         saved: BEGORO_1928.pdf  (1479 KB)
+2026-05-15 12:12:32,134  INFO         saved: BEGORO_1929.pdf  (1527 KB)
+2026-05-15 12:12:34,185  INFO         saved: BEGORO_1930.pdf  (1403 KB)
+2026-05-15 12:12:36,367  INFO         saved: BEGORO_1931.pdf  (1480 KB)
+2026-05-15 12:12:38,565  INFO         saved: BEGORO_1932.pdf  (1694 KB)
+2026-05-15 12:12:40,628  INFO         saved: BEGORO_1933.pdf  (1360 KB)
+2026-05-15 12:12:42,932  INFO         saved: BEGORO_1934.pdf  (1367 KB)
+2026-05-15 12:12:45,020  INFO         saved: BEGORO_1935.pdf  (1310 KB)
+2026-05-15 12:12:47,119  INFO         saved: BEGORO_1936.pdf  (767 KB)
+2026-05-15 12:12:48,619  INFO     [station] Bibiani
+2026-05-15 12:12:48,620  INFO       [station] https://metoffice.access.preservica.com/SO_8723d319-7bb8-4ada-b8a8-fdb21e1d305c/
+2026-05-15 12:12:51,113  INFO       3 records
+2026-05-15 12:12:51,778  INFO         saved: BIBIANI_1936.pdf  (1245 KB)
+2026-05-15 12:12:54,132  INFO         saved: BIBIANI_1937.pdf  (1200 KB)
+2026-05-15 12:12:56,304  INFO         saved: BIBIANI_1938.pdf  (212 KB)
+2026-05-15 12:12:57,805  INFO     [station] Bogosu
+2026-05-15 12:12:57,805  INFO       [station] https://metoffice.access.preservica.com/SO_0ace32a2-d271-43ab-84dd-02cc4ae66b46/
+2026-05-15 12:13:00,467  INFO       2 records
+2026-05-15 12:13:01,160  INFO         saved: BOGOSU_1937.pdf  (903 KB)
+2026-05-15 12:13:03,284  INFO         saved: BOGOSU_1938.pdf  (202 KB)
+2026-05-15 12:13:04,785  INFO     [station] Bondaye
+2026-05-15 12:13:04,785  INFO       [station] https://metoffice.access.preservica.com/SO_c6227a37-dbb6-4c30-a5c4-bdcee2950b09/
+2026-05-15 12:13:07,319  INFO       2 records
+2026-05-15 12:13:08,045  INFO         saved: BONDAYE_1937.pdf  (1132 KB)
+2026-05-15 12:13:10,022  INFO         saved: BONDAYE_1938.pdf  (239 KB)
+2026-05-15 12:13:11,523  INFO     [station] Cape Coast
+2026-05-15 12:13:11,523  INFO       [station] https://metoffice.access.preservica.com/SO_83cd687b-86af-4cfa-a34a-63eb6a44f89f/
+2026-05-15 12:13:14,187  INFO       [station] https://metoffice.access.preservica.com/SO_83cd687b-86af-4cfa-a34a-63eb6a44f89f/?pg=2
+2026-05-15 12:13:16,465  INFO       32 records
+2026-05-15 12:13:16,923  INFO         saved: CAPE_COAST_1895.pdf  (469 KB)
+2026-05-15 12:13:18,910  INFO         saved: CAPE_COAST_1896.pdf  (1952 KB)
+2026-05-15 12:13:21,008  INFO         saved: CAPE_COAST_1897.pdf  (2004 KB)
+2026-05-15 12:13:23,140  INFO         saved: CAPE_COAST_1898.pdf  (2035 KB)
+2026-05-15 12:13:25,397  INFO         saved: CAPE_COAST_1899.pdf  (2209 KB)
+2026-05-15 12:13:27,485  INFO         saved: CAPE_COAST_1900.pdf  (1897 KB)
+2026-05-15 12:13:29,907  INFO         saved: CAPE_COAST_1901.pdf  (1979 KB)
+2026-05-15 12:13:31,999  INFO         saved: CAPE_COAST_1902.pdf  (2578 KB)
+2026-05-15 12:13:34,200  INFO         saved: CAPE_COAST_1903.pdf  (2131 KB)
+2026-05-15 12:13:36,408  INFO         saved: CAPE_COAST_1904.pdf  (2203 KB)
+2026-05-15 12:13:38,545  INFO         saved: CAPE_COAST_1905.pdf  (2026 KB)
+2026-05-15 12:13:40,866  INFO         saved: CAPE_COAST_1906.pdf  (2014 KB)
+2026-05-15 12:13:42,926  INFO         saved: CAPE_COAST_1907.pdf  (1970 KB)
+2026-05-15 12:13:45,028  INFO         saved: CAPE_COAST_1908.pdf  (1892 KB)
+2026-05-15 12:13:47,389  INFO         saved: CAPE_COAST_1909.pdf  (1921 KB)
+2026-05-15 12:13:49,522  INFO         saved: CAPE_COAST_1910.pdf  (2031 KB)
+2026-05-15 12:13:51,599  INFO         saved: CAPE_COAST_1911.pdf  (1937 KB)
+2026-05-15 12:13:53,926  INFO         saved: CAPE_COAST_1912_01-1912_06.pdf  (985 KB)
+2026-05-15 12:13:56,246  INFO         saved: CAPE_COAST_1918.pdf  (605 KB)
+2026-05-15 12:13:58,230  INFO         saved: CAPE_COAST_1919.pdf  (498 KB)
+2026-05-15 12:14:00,394  INFO         saved: CAPE_COAST_1920.pdf  (451 KB)
+2026-05-15 12:14:02,635  INFO         saved: CAPE_COAST_1928.pdf  (647 KB)
+2026-05-15 12:14:04,824  INFO         saved: CAPE_COAST_1929.pdf  (1538 KB)
+2026-05-15 12:14:06,850  INFO         saved: CAPE_COAST_1930.pdf  (1561 KB)
+2026-05-15 12:14:08,986  INFO         saved: CAPE_COAST_1931.pdf  (1778 KB)
+2026-05-15 12:14:11,349  INFO         saved: CAPE_COAST_1932.pdf  (2592 KB)
+2026-05-15 12:14:13,607  INFO         saved: CAPE_COAST_1933.pdf  (1840 KB)
+2026-05-15 12:14:15,688  INFO         saved: CAPE_COAST_1934.pdf  (1340 KB)
+2026-05-15 12:14:17,777  INFO         saved: CAPE_COAST_1935.pdf  (1490 KB)
+2026-05-15 12:14:20,145  INFO         saved: CAPE_COAST_1936.pdf  (1519 KB)
+2026-05-15 12:14:22,291  INFO         saved: CAPE_COAST_1937.pdf  (1447 KB)
+2026-05-15 12:14:24,352  INFO         saved: CAPE_COAST_1938.pdf  (222 KB)
+2026-05-15 12:14:25,852  INFO     [station] Esiama
+2026-05-15 12:14:25,853  INFO       [station] https://metoffice.access.preservica.com/SO_b1c3ded9-a94c-4b85-8135-60c73955f29e/
+2026-05-15 12:14:28,245  INFO       9 records
+2026-05-15 12:14:28,812  INFO         saved: ESIAMA_1930.pdf  (1095 KB)
+2026-05-15 12:14:31,127  INFO         saved: ESIAMA_1931.pdf  (1552 KB)
+2026-05-15 12:14:33,173  INFO         saved: ESIAMA_1932.pdf  (1640 KB)
+2026-05-15 12:14:35,256  INFO         saved: ESIAMA_1933.pdf  (1213 KB)
+2026-05-15 12:14:37,430  INFO         saved: ESIAMA_1934.pdf  (1094 KB)
+2026-05-15 12:14:39,713  INFO         saved: ESIAMA_1935.pdf  (1219 KB)
+2026-05-15 12:14:41,680  INFO         saved: ESIAMA_1936.pdf  (1410 KB)
+2026-05-15 12:14:43,824  INFO         saved: ESIAMA_1937.pdf  (1295 KB)
+2026-05-15 12:14:45,967  INFO         saved: ESIAMA_1938.pdf  (219 KB)
+2026-05-15 12:14:47,467  INFO     [station] Gambaga
+2026-05-15 12:14:47,467  INFO       [station] https://metoffice.access.preservica.com/SO_f63252fd-5e4d-4dd1-9337-c20586273ed0/
+2026-05-15 12:14:50,518  INFO       19 records
+2026-05-15 12:14:51,379  INFO         saved: GAMBAGA_1899.pdf  (2641 KB)
+2026-05-15 12:14:53,505  INFO         saved: GAMBAGA_1900.pdf  (1878 KB)
+2026-05-15 12:14:55,718  INFO         saved: GAMBAGA_1901.pdf  (2082 KB)
+2026-05-15 12:14:58,325  INFO         saved: GAMBAGA_1902.pdf  (2373 KB)
+2026-05-15 12:15:00,547  INFO         saved: GAMBAGA_1903.pdf  (1838 KB)
+2026-05-15 12:15:02,784  INFO         saved: GAMBAGA_1904.pdf  (2098 KB)
+2026-05-15 12:15:04,815  INFO         saved: GAMBAGA_1905.pdf  (1919 KB)
+2026-05-15 12:15:07,174  INFO         saved: GAMBAGA_1906.pdf  (1960 KB)
+2026-05-15 12:15:09,282  INFO         saved: GAMBAGA_1907.pdf  (2038 KB)
+2026-05-15 12:15:11,286  INFO         saved: GAMBAGA_1908.pdf  (1903 KB)
+2026-05-15 12:15:13,576  INFO         saved: GAMBAGA_1909.pdf  (1908 KB)
+2026-05-15 12:15:15,519  INFO         saved: GAMBAGA_1910.pdf  (2017 KB)
+2026-05-15 12:15:18,080  INFO         saved: GAMBAGA_1911.pdf  (1919 KB)
+2026-05-15 12:15:20,503  INFO         saved: GAMBAGA_1912_01-1912_06.pdf  (963 KB)
+2026-05-15 12:15:22,396  INFO         saved: GAMBAGA_1917.pdf  (379 KB)
+2026-05-15 12:15:24,697  INFO         saved: GAMBAGA_1918.pdf  (598 KB)
+2026-05-15 12:15:26,825  INFO         saved: GAMBAGA_1919.pdf  (504 KB)
+2026-05-15 12:15:28,926  INFO         saved: GAMBAGA_1920.pdf  (458 KB)
+2026-05-15 12:15:31,115  INFO         saved: GAMBAGA_1921.pdf  (178 KB)
+2026-05-15 12:15:32,615  INFO     [station] Ho
+2026-05-15 12:15:32,616  INFO       [station] https://metoffice.access.preservica.com/SO_525ea979-0271-416f-889e-964e65aa18b8/
+2026-05-15 12:15:34,962  INFO       6 records
+2026-05-15 12:15:35,455  INFO         saved: HO_1921.pdf  (960 KB)
+2026-05-15 12:15:37,976  INFO         saved: HO_1922.pdf  (1523 KB)
+2026-05-15 12:15:40,922  INFO         saved: HO_1923.pdf  (1400 KB)
+2026-05-15 12:15:42,976  INFO         saved: HO_1924.pdf  (1706 KB)
+2026-05-15 12:15:45,259  INFO         saved: HO_1925.pdf  (1780 KB)
+2026-05-15 12:15:47,666  INFO         saved: HO_1926.pdf  (1871 KB)
+2026-05-15 12:15:49,166  INFO     [station] Jasikan
+2026-05-15 12:15:49,166  INFO       [station] https://metoffice.access.preservica.com/SO_647399b3-d245-462b-9ed8-5307e6252877/
+2026-05-15 12:15:51,989  INFO       2 records
+2026-05-15 12:15:52,499  INFO         saved: JASIKAN_1937.pdf  (325 KB)
+2026-05-15 12:15:54,570  INFO         saved: JASIKAN_1938.pdf  (187 KB)
+2026-05-15 12:15:56,070  INFO     [station] Tamale
+2026-05-15 12:15:56,071  INFO       [station] https://metoffice.access.preservica.com/SO_27506858-9e1a-4320-b177-bd41a94978e8/
+2026-05-15 12:15:58,532  INFO       [station] https://metoffice.access.preservica.com/SO_27506858-9e1a-4320-b177-bd41a94978e8/?pg=2
+2026-05-15 12:16:00,990  INFO       34 records
+2026-05-15 12:16:01,856  INFO         saved: TAMALE_1908.pdf  (939 KB)
+2026-05-15 12:16:04,078  INFO         saved: TAMALE_1909.pdf  (1942 KB)
+2026-05-15 12:16:06,294  INFO         saved: TAMALE_1910.pdf  (2037 KB)
+2026-05-15 12:16:08,887  INFO         saved: TAMALE_1911.pdf  (1960 KB)
+2026-05-15 12:16:11,505  INFO         saved: TAMALE_1912_01-1912_06.pdf  (1004 KB)
+2026-05-15 12:16:13,827  INFO         saved: TAMALE_1917.pdf  (393 KB)
+2026-05-15 12:16:16,187  INFO         saved: TAMALE_1918.pdf  (601 KB)
+2026-05-15 12:16:19,091  INFO         saved: TAMALE_1919.pdf  (507 KB)
+2026-05-15 12:16:21,312  INFO         saved: TAMALE_1920.pdf  (465 KB)
+2026-05-15 12:16:23,875  INFO         saved: TAMALE_1921.pdf  (1324 KB)
+2026-05-15 12:16:26,116  INFO         saved: TAMALE_1922.pdf  (1492 KB)
+2026-05-15 12:16:28,396  INFO         saved: TAMALE_1923.pdf  (1362 KB)
+2026-05-15 12:16:30,619  INFO         saved: TAMALE_1924.pdf  (1529 KB)
+2026-05-15 12:16:33,623  INFO         saved: TAMALE_1925.pdf  (1594 KB)
+2026-05-15 12:16:35,650  INFO         saved: TAMALE_1926.pdf  (1426 KB)
+2026-05-15 12:16:37,762  INFO         saved: TAMALE_1927.pdf  (1435 KB)
+2026-05-15 12:16:39,723  INFO         saved: TAMALE_1928.pdf  (1516 KB)
+2026-05-15 12:16:41,794  INFO         saved: TAMALE_1929.pdf  (1711 KB)
+2026-05-15 12:16:44,733  INFO         saved: TAMALE_1930.pdf  (1701 KB)
+2026-05-15 12:16:46,998  INFO         saved: TAMALE_1931.pdf  (1839 KB)
+2026-05-15 12:16:49,297  INFO         saved: TAMALE_1932.pdf  (1771 KB)
+2026-05-15 12:16:51,609  INFO         saved: TAMALE_1933.pdf  (1502 KB)
+2026-05-15 12:16:53,680  INFO         saved: TAMALE_1934.pdf  (1304 KB)
+2026-05-15 12:16:55,852  INFO         saved: TAMALE_1935.pdf  (1444 KB)
+2026-05-15 12:16:58,453  INFO         saved: TAMALE_1936.pdf  (1590 KB)
+2026-05-15 12:17:00,650  INFO         saved: TAMALE_1937.pdf  (1746 KB)
+2026-05-15 12:17:02,632  INFO         saved: TAMALE_1938.pdf  (245 KB)
+2026-05-15 12:17:05,403  INFO         saved: TAMALE_1942-08_1942-12.pdf  (4072 KB)
+2026-05-15 12:17:08,085  INFO         saved: TAMALE_1943.pdf  (9923 KB)
+2026-05-15 12:17:10,752  INFO         saved: TAMALE_1944.pdf  (13995 KB)
+2026-05-15 12:17:13,882  INFO         saved: TAMALE_1945.pdf  (18216 KB)
+2026-05-15 12:17:17,063  INFO         saved: TAMALE_1946.pdf  (16442 KB)
+2026-05-15 12:17:20,086  INFO         saved: TAMALE_1947.pdf  (15100 KB)
+2026-05-15 12:17:22,400  INFO         saved: TAMALE_1948-01_1948-05.pdf  (6523 KB)
+2026-05-15 12:17:23,900  INFO     [station] Tarkwa (Tarquah)
+2026-05-15 12:17:23,901  INFO       [station] https://metoffice.access.preservica.com/SO_7c05af85-4af3-4dc3-aeec-083543752271/
+2026-05-15 12:17:26,787  INFO       18 records
+2026-05-15 12:17:27,406  INFO         saved: TARKWA_1907_12.pdf  (177 KB)
+2026-05-15 12:17:29,872  INFO         saved: TARKWA_1908.pdf  (1953 KB)
+2026-05-15 12:17:31,922  INFO         saved: TARKWA_1909.pdf  (1928 KB)
+2026-05-15 12:17:34,001  INFO         saved: TARKWA_1925.pdf  (1737 KB)
+2026-05-15 12:17:36,239  INFO         saved: TARKWA_1926.pdf  (1412 KB)
+2026-05-15 12:17:38,396  INFO         saved: TARKWA_1927.pdf  (1387 KB)
+2026-05-15 12:17:40,381  INFO         saved: TARKWA_1928.pdf  (551 KB)
+2026-05-15 12:17:42,703  INFO         saved: TARQUAH_1910.pdf  (2144 KB)
+2026-05-15 12:17:44,822  INFO         saved: TARQUAH_1911.pdf  (2064 KB)
+2026-05-15 12:17:46,883  INFO         saved: TARQUAH_1912_01-1912_06.pdf  (1036 KB)
+2026-05-15 12:17:48,846  INFO         saved: TARQUAH_1917.pdf  (401 KB)
+2026-05-15 12:17:51,209  INFO         saved: TARQUAH_1918.pdf  (607 KB)
+2026-05-15 12:17:53,192  INFO         saved: TARQUAH_1919.pdf  (477 KB)
+2026-05-15 12:17:55,638  INFO         saved: TARQUAH_1920.pdf  (484 KB)
+2026-05-15 12:17:57,659  INFO         saved: TARQUAH_1921.pdf  (1604 KB)
+2026-05-15 12:17:59,634  INFO         saved: TARQUAH_1922.pdf  (1354 KB)
+2026-05-15 12:18:01,608  INFO         saved: TARQUAH_1923.pdf  (1309 KB)
+2026-05-15 12:18:04,013  INFO         saved: TARQUAH_1924.pdf  (1814 KB)
+2026-05-15 12:18:05,513  INFO     [station] Various stations
+2026-05-15 12:18:05,514  INFO       [station] https://metoffice.access.preservica.com/SO_5baec1c9-7f37-4fe1-ba3f-bfb50e12cd9b/
+2026-05-15 12:18:08,163  INFO       8 records
+2026-05-15 12:18:08,611  INFO         saved: ATURI_1934.pdf  (1591 KB)
+2026-05-15 12:18:10,584  INFO         saved: KUBI_KUR_1895-1899.pdf  (1473 KB)
+2026-05-15 12:18:12,541  INFO         saved: VARIOUS_STATIONS_1912_07-1912_12.pdf  (523 KB)
+2026-05-15 12:18:15,250  INFO         saved: VARIOUS_STATIONS_1913.pdf  (1075 KB)
+2026-05-15 12:18:17,206  INFO         saved: VARIOUS_STATIONS_1914.pdf  (936 KB)
+2026-05-15 12:18:19,336  INFO         saved: VARIOUS_STATIONS_1915.pdf  (1106 KB)
+2026-05-15 12:18:21,336  INFO         saved: VARIOUS_STATIONS_1916.pdf  (1182 KB)
+2026-05-15 12:18:23,456  INFO         saved: VARIOUS_STATIONS_1917-01_1917-02.pdf  (176 KB)
+2026-05-15 12:18:24,957  INFO     [station] Winnebah
+2026-05-15 12:18:24,986  INFO       [station] https://metoffice.access.preservica.com/SO_5e6d453f-e284-4d83-8a8e-3b2aba95e451/
+2026-05-15 12:18:27,418  INFO       5 records
+2026-05-15 12:18:27,882  INFO         saved: WINNEBAH_1917.pdf  (393 KB)
+2026-05-15 12:18:30,030  INFO         saved: WINNEBAH_1918.pdf  (605 KB)
+2026-05-15 12:18:31,970  INFO         saved: WINNEBAH_1919.pdf  (466 KB)
+2026-05-15 12:18:33,892  INFO         saved: WINNEBAH_1920.pdf  (458 KB)
+2026-05-15 12:18:35,879  INFO         saved: WINNEBAH_1921.pdf  (179 KB)
+2026-05-15 12:18:37,380  INFO     [station] Zuarungu
+2026-05-15 12:18:37,380  INFO       [station] https://metoffice.access.preservica.com/SO_850360a6-a672-48a3-adee-4927c053ba88/
+2026-05-15 12:18:40,118  INFO       2 records
+2026-05-15 12:18:40,570  INFO         saved: ZUARUNGU_1937.pdf  (537 KB)
+2026-05-15 12:18:42,870  INFO         saved: ZUARUNGU_1938.pdf  (200 KB)
+2026-05-15 12:18:44,371  INFO     === Done: 319 downloaded, 0 failed ===
+2026-05-15 12:18:44,371  INFO     Files at: /home/chantelle/Desktop/ocr_data_recovery/ghana_images

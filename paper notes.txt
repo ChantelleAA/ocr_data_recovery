@@ -1,0 +1,24 @@
+Our paper is organized as follows. We first summarize
+past experiences and related works in automating the
+transcription process. Then we propose a strategy to digitize scanned handwritten tabular records by combining
+different AI models. Additionally we combine layout analysis with text recognition, two of the most important steps
+found in data transcription studies but often researched separately. Layout analysis is especially important for
+register pages or any document that contains an internal
+order to the page. We also attempt to capture empty cells
+and to segment unique elements as part of this workflow.
+We are less concerned with achieving SOTA accuracy rates
+or examining the performance of different AI methods in
+favour of integrating layout analysis and text recognition
+with machine learning techniques into a robust workflow
+to transcribe historical handwritten tabular documents.
+We test the workflow on scanned register pages that are
+part of the Data Rescue: Archives and Weather (DRAW)
+database (https://draw.geog.mcgill.ca).
+We expand on approaches like Ferro et al. (2023) and
+Qureshi et al. (2022) to apply automation to historical cursive fonts, numerical content and dense tabular layouts.
+We hope that the workflow can guide future research and
+innovation on automated historical document transcription and suggest further improvements through image
+dataset availability, hyperparameter tuning, model training and algorithm optimization. The workflow and its
+testing also can serve as a benchmark for future research
+at the intersection of historical data rescue, citizen science
+and AI.

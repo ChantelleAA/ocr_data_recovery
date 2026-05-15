@@ -7,7 +7,7 @@ Flow:
   2. Station pages (metoffice.access.preservica.com/SO_)  -> record IO_ links (paginated)
   3. Download each record from digital.nmla.metoffice.gov.uk/download/file/IO_[ID]
 """
-
+import os
 import re
 import time
 import logging
@@ -20,16 +20,18 @@ from bs4 import BeautifulSoup
 ROOT_URL = "https://digital.nmla.metoffice.gov.uk/index.php?name=SO_95955feb-edca-4224-b8a4-fcb81a7c73bf"
 DL_BASE  = "https://digital.nmla.metoffice.gov.uk/download/file"
 PRES_BASE = "https://metoffice.access.preservica.com"
-OUT_DIR  = Path("/home/chantelle/Desktop/data_recovery/ocr_data_recovery/ghana_images")
+OUT_DIR  = Path("/home/chantelle/Desktop/ocr_data_recovery/ghana_images")
 DELAY    = 1.5    # polite delay between requests (seconds)
 TIMEOUT  = 60
+
+# os.makedirs("scrape_ghana.log", exist_ok=True)
 
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s  %(levelname)-7s  %(message)s",
     handlers=[
         logging.StreamHandler(),
-        logging.FileHandler(Path("/home/chantelle/Desktop/data_recovery/scrape_ghana.log")),
+        logging.FileHandler(Path("/home/chantelle/Desktop/ocr_data_recovery/scrape_ghana.log")),
     ],
 )
 log = logging.getLogger(__name__)
@@ -62,34 +64,42 @@ def collect_stations() -> list[tuple[str, str]]:
     """Return [(station_name, preservica_url), ...] across all root pages."""
     stations: list[tuple[str, str]] = []
     seen_ids: set[str] = set()
+    visited: set[str] = set()
 
     page_url = ROOT_URL
     while page_url:
+        if page_url in visited:
+            log.warning("[root] already visited %s — stopping pagination", page_url)
+            break
+        visited.add(page_url)
+
         log.info("[root] %s", page_url)
         r = get(page_url)
         s = soup(r)
 
         for a in s.find_all("a", href=True):
             href = a["href"]
-            # Station links: preservica.com/SO_[id]/
-            if re.search(r"metoffice\.access\.preservica\.com/SO_[0-9a-f\-]+/?$", href):
-                so_id = re.search(r"(SO_[0-9a-f\-]+)", href).group(1)
-                if so_id not in seen_ids:
-                    seen_ids.add(so_id)
-                    label = a.get_text(strip=True) or so_id
-                    stations.append((label, href.rstrip("/") + "/"))
+            # Station links: preservica.com/SO_[id] (allow query params after the id)
+            if "metoffice.access.preservica.com" in href and "/SO_" in href:
+                m = re.search(r"(SO_[0-9a-f\-]+)", href)
+                if m:
+                    so_id = m.group(1)
+                    if so_id not in seen_ids:
+                        seen_ids.add(so_id)
+                        label = a.get_text(strip=True) or so_id
+                        base = href.split("?")[0].rstrip("/") + "/"
+                        stations.append((label, base))
 
-        # Pagination: look for next page link at preservica domain
+        # Pagination: compute current page from the URL we just fetched, not the reset variable
+        current_pg = int(parse_qs(urlparse(page_url).query).get("pg", ["1"])[0])
         page_url = None
         for a in s.find_all("a", href=True):
             href = a["href"]
             if "metoffice.access.preservica.com" in href and "pg=" in href and "SO_95955feb" in href:
-                # pick the smallest unvisited page number
                 pg = parse_qs(urlparse(href).query).get("pg", [None])[0]
-                current_pg = parse_qs(urlparse(page_url or ROOT_URL).query).get("pg", ["1"])[0]
-                if pg and int(pg) > int(current_pg):
+                if pg and int(pg) > current_pg:
                     page_url = href
-                    break
+                    current_pg = int(pg)  # keep scanning for even higher pages
 
     return stations
 
@@ -121,18 +131,18 @@ def collect_records(station_url: str) -> list[tuple[str, str]]:
                     records.append((a.get_text(strip=True) or io_id, io_id))
 
         # Next page within this station
+        curr_match = re.search(r"pg=(\d+)", page_url)
+        curr = int(curr_match.group(1)) if curr_match else 1
         page_url = None
         for a in s.find_all("a", href=True):
             href = a["href"]
             if station_url.split("?")[0].rstrip("/") in href and "pg=" in href:
-                current_pg_match = re.search(r"pg=(\d+)", page_url or "pg=1")
-                next_pg_match    = re.search(r"pg=(\d+)", href)
+                next_pg_match = re.search(r"pg=(\d+)", href)
                 if next_pg_match:
-                    curr = int(current_pg_match.group(1)) if current_pg_match else 1
-                    nxt  = int(next_pg_match.group(1))
+                    nxt = int(next_pg_match.group(1))
                     if nxt > curr:
                         page_url = href
-                        break
+                        curr = nxt
 
     return records
 
